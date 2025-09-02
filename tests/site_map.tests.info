@@ -2,4 +2,4 @@
 name = Site map
 description = Tests main module logic
 group = Sitemap
-file = tests/site_map.test
+file = site_map.test
